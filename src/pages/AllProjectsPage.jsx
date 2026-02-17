@@ -10,6 +10,8 @@ const AllProjectsPage = () => {
   useEffect(() => {
     window.scrollTo(0, 0);
     
+    const element = pageRef.current;
+    
     const observer = new IntersectionObserver(
       (entries) => {
         entries.forEach((entry) => {
@@ -25,13 +27,13 @@ const AllProjectsPage = () => {
       { threshold: 0.1 }
     );
 
-    if (pageRef.current) {
-      observer.observe(pageRef.current);
+    if (element) {
+      observer.observe(element);
     }
 
     return () => {
-      if (pageRef.current) {
-        observer.unobserve(pageRef.current);
+      if (element) {
+        observer.unobserve(element);
       }
     };
   }, []);

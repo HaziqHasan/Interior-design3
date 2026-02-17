@@ -8,6 +8,8 @@ const Footer = () => {
   const footerRef = useRef(null);
 
   useEffect(() => {
+    const element = footerRef.current;
+    
     const observer = new IntersectionObserver(
       ([entry]) => {
         if (entry.isIntersecting) {
@@ -17,13 +19,13 @@ const Footer = () => {
       { threshold: 0.1 }
     );
 
-    if (footerRef.current) {
-      observer.observe(footerRef.current);
+    if (element) {
+      observer.observe(element);
     }
 
     return () => {
-      if (footerRef.current) {
-        observer.unobserve(footerRef.current);
+      if (element) {
+        observer.unobserve(element);
       }
     };
   }, []);

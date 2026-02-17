@@ -1,4 +1,4 @@
-import { useState, useEffect } from "react";
+import { useState, useEffect,useCallback } from "react";
 import { ChevronLeft, ChevronRight } from "lucide-react";
 import { heroSlides } from "../data/mockData";
 import { useNavigate } from "react-router-dom";
@@ -8,21 +8,22 @@ const HeroSlider = () => {
   const [isAnimating, setIsAnimating] = useState(false);
   const navigate = useNavigate();
 
-  useEffect(() => {
-    const timer = setInterval(() => {
-      nextSlide();
-    }, 5000);
+const nextSlideCallback = useCallback(() => {
+  if (!isAnimating) {
+    setIsAnimating(true);
+    setCurrentSlide(prev => (prev + 1) % heroSlides.length);
+    setTimeout(() => setIsAnimating(false), 500);
+  }
+}, [isAnimating]);
 
-    return () => clearInterval(timer);
-  }, [currentSlide]);
 
-  const nextSlide = () => {
-    if (!isAnimating) {
-      setIsAnimating(true);
-      setCurrentSlide((prev) => (prev + 1) % heroSlides.length);
-      setTimeout(() => setIsAnimating(false), 500);
-    }
-  };
+useEffect(() => {
+  const timer = setInterval(nextSlideCallback, 5000);
+  return () => clearInterval(timer);
+}, [nextSlideCallback]);
+
+
+  const nextSlide = () => nextSlideCallback();
 
   const prevSlide = () => {
     if (!isAnimating) {
