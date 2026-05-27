@@ -285,7 +285,7 @@ export const testimonials = [
     role: "CEO, Morrison Enterprises",
     location: "Manhattan, New York",
     rating: 5,
-    text: "Aurelia Interiors transformed our penthouse into an absolute masterpiece. Sophia's attention to detail and understanding of luxury design is unparalleled. Every element was thoughtfully curated to reflect our lifestyle.",
+    text: "Digant Interiors transformed our penthouse into an absolute masterpiece. Sophia's attention to detail and understanding of luxury design is unparalleled. Every element was thoughtfully curated to reflect our lifestyle.",
     image: "https://images.pexels.com/photos/774909/pexels-photo-774909.jpeg"
   },
   {
@@ -294,7 +294,7 @@ export const testimonials = [
     role: "Tech Entrepreneur",
     location: "San Francisco, CA",
     rating: 5,
-    text: "Working with Aurelia Interiors was an exceptional experience. The team's professionalism and creative vision exceeded all expectations. Our modern workspace is now the envy of our industry.",
+    text: "Working with Digant Interiors was an exceptional experience. The team's professionalism and creative vision exceeded all expectations. Our modern workspace is now the envy of our industry.",
     image: "https://images.pexels.com/photos/220453/pexels-photo-220453.jpeg"
   },
   {
@@ -312,7 +312,7 @@ export const testimonials = [
     role: "Investment Banker",
     location: "London, UK",
     rating: 5,
-    text: "The level of craftsmanship and sophistication Aurelia Interiors brought to our residence is simply outstanding. Every room tells a story of luxury and refinement. Highly recommended for discerning clients.",
+    text: "The level of craftsmanship and sophistication Digant Interiors brought to our residence is simply outstanding. Every room tells a story of luxury and refinement. Highly recommended for discerning clients.",
     image: "https://images.pexels.com/photos/2379004/pexels-photo-2379004.jpeg"
   },
   {
@@ -321,38 +321,38 @@ export const testimonials = [
     role: "Art Collector",
     location: "Miami Beach, FL",
     rating: 5,
-    text: "Aurelia Interiors created a sanctuary that perfectly showcases our art collection while maintaining an inviting atmosphere. Sophia's expertise in luxury residential design is truly world-class.",
+    text: "Digant Interiors created a sanctuary that perfectly showcases our art collection while maintaining an inviting atmosphere. Sophia's expertise in luxury residential design is truly world-class.",
     image: "https://images.pexels.com/photos/415829/pexels-photo-415829.jpeg"
   }
 ];
 
 export const companyInfo = {
-  name: "Aurelia Interiors",
+  name: "Digant Interiors",
   tagline: "Where Luxury Meets Timeless Design",
   founder: {
-    name: "Sophia Sterling",
+    // name: "Sophia Sterling",
     title: "Founder & Creative Director",
     image: "https://images.pexels.com/photos/33871730/pexels-photo-33871730.jpeg",
-    bio: "With over 15 years of experience in luxury interior design, Sophia Sterling has established Aurelia Interiors as a beacon of elegance and innovation in the design world."
+    bio: "With over 15 years of experience in luxury interior design, Sophia Sterling has established Digant Interiors as a beacon of elegance and innovation in the design world."
   },
   about: {
-    intro: "Aurelia Interiors is a premier luxury interior design firm specializing in creating bespoke spaces that reflect the unique personality and lifestyle of our distinguished clientele.",
+    intro: "Digant Interiors is a premier luxury interior design firm specializing in creating bespoke spaces that reflect the unique personality and lifestyle of our distinguished clientele.",
     mission: "Our mission is to transform ordinary spaces into extraordinary experiences through meticulous attention to detail, timeless design principles, and a commitment to excellence that defines luxury living.",
     experience: "15+ Years of Excellence",
     projectsCompleted: "200+ Luxury Projects",
     philosophy: "We believe that true luxury lies in the perfect harmony of aesthetics, functionality, and craftsmanship. Every project we undertake is a testament to our dedication to creating spaces that inspire and endure."
   },
   contact: {
-    email: "hello@aureliainteriors.com",
-    phone: "+1 (212) 555-0198",
+    email: "hello@digantinteriors.com",
+    phone: "9834433978",
     address: "450 Park Avenue, Suite 2100, New York, NY 10022",
     hours: "Monday - Friday: 9:00 AM - 6:00 PM"
   },
   social: {
-    instagram: "https://instagram.com/aureliainteriors",
-    pinterest: "https://pinterest.com/aureliainteriors",
-    facebook: "https://facebook.com/aureliainteriors",
-    linkedin: "https://linkedin.com/company/aureliainteriors"
+    instagram: "https://www.instagram.com/digant_interiors/",
+    // pinterest: "https://pinterest.com/digantinteriors",
+    // facebook: "https://facebook.com/digantinteriors",
+    // linkedin: "https://linkedin.com/company/digantinteriors"
   }
 };
 

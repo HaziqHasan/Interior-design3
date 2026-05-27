@@ -164,7 +164,7 @@ const Footer = () => {
               >
                 <Instagram className="w-5 h-5" />
               </a>
-              <a
+              {/* <a
                 href={companyInfo.social.facebook}
                 target="_blank"
                 rel="noopener noreferrer"
@@ -187,7 +187,7 @@ const Footer = () => {
                 className="w-10 h-10 rounded-full bg-[#3a3a3a] flex items-center justify-center hover:bg-[#D4AF37] transition-all duration-300 transform hover:scale-110"
               >
                 <Pinterest className="w-5 h-5" />
-              </a>
+              </a> */}
             </div>
             <p className="text-sm text-gray-400 mt-6">{companyInfo.contact.hours}</p>
           </div>
