@@ -46,12 +46,37 @@ const ContactSection = () => {
     });
   };
 
+  const formatWhatsAppNumber = (phone) => {
+    const digits = phone.replace(/\D/g, "");
+
+    if (!digits) return "";
+    if (digits.length === 10) return `91${digits}`;
+    if (digits.length > 10 && digits.startsWith("0")) return `91${digits.slice(1)}`;
+
+    return digits;
+  };
+
   const handleSubmit = (e) => {
     e.preventDefault();
-    // Static form - just show success message
-    toast.success("Thank you! We'll get back to you soon.", {
+
+    const whatsappNumber = formatWhatsAppNumber(companyInfo.contact.phone);
+    const message = [
+      `Name: ${formData.name}`,
+      `Email: ${formData.email}`,
+      `Phone: ${formData.phone || "Not provided"}`,
+      `Subject: ${formData.subject}`,
+      "",
+      formData.message
+    ].join("\n");
+
+    const whatsappUrl = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+
+    window.open(whatsappUrl, "_blank", "noopener,noreferrer");
+
+    toast.success("Opening WhatsApp with your message…", {
       duration: 3000,
     });
+
     setFormData({
       name: "",
       email: "",

@@ -29,7 +29,7 @@ export const featuredProjects = [
   {
     id: 1,
     name: "Royal Penthouse Suite",
-    image: "https://images.unsplash.com/photo-1581784878214-8d5596b98a01",
+    image: "/IMG_1668.jpeg",
     quote: "Contemporary luxury living",
     description: "A stunning penthouse transformation featuring bespoke furniture, premium Italian marble, and custom lighting design.",
     category: "Residential",
@@ -37,22 +37,20 @@ export const featuredProjects = [
     area: "4,500 sq ft",
     year: "2024",
     gallery: [
-      "https://images.unsplash.com/photo-1581784878214-8d5596b98a01",
-      "https://images.unsplash.com/photo-1599696848652-f0ff23bc911f",
-      "https://images.unsplash.com/photo-1564078516393-cf04bd966897",
-      "https://images.unsplash.com/photo-1616594039964-ae9021a400a0"
+      "/IMG_1668.jpeg",
+      "/IMG_1825.jpeg",
+      "/IMG_1837.jpeg"
     ],
     galleryDescriptions: [
       "Open-concept living area with modern pendant lighting",
       "Custom-designed lounge space with premium materials",
-      "Elegant reading nook with natural lighting",
-      "Master bedroom with sophisticated color palette"
+      "Elegant reading nook with natural lighting"
     ]
   },
   {
     id: 2,
     name: "Modern Dining Excellence",
-    image: "https://images.unsplash.com/photo-1621293954908-907159247fc8",
+    image: "/IMG_1825.jpeg",
     quote: "Where culinary art meets design",
     description: "An exquisite dining space with custom millwork, statement lighting, and carefully curated art pieces.",
     category: "Residential",
@@ -60,9 +58,9 @@ export const featuredProjects = [
     area: "2,800 sq ft",
     year: "2024",
     gallery: [
-      "https://images.unsplash.com/photo-1621293954908-907159247fc8",
-      "https://images.unsplash.com/photo-1696986681606-b156ccd761c5",
-      "https://images.unsplash.com/photo-1628745277862-bc0b2d68c50c"
+      "/IMG_1825.jpeg",
+      "/IMG_1839.jpeg",
+      "/Pi6.jpg"
     ],
     galleryDescriptions: [
       "Elegant dining room with premium wood finishes",
@@ -73,7 +71,7 @@ export const featuredProjects = [
   {
     id: 3,
     name: "Serene Sanctuary",
-    image: "https://images.unsplash.com/photo-1564078516393-cf04bd966897",
+    image: "/IMG_1837.jpeg",
     quote: "A haven of tranquility",
     description: "A peaceful retreat designed with natural materials, soft textures, and harmonious color palettes.",
     category: "Residential",
@@ -81,9 +79,9 @@ export const featuredProjects = [
     area: "3,200 sq ft",
     year: "2023",
     gallery: [
-      "https://images.unsplash.com/photo-1564078516393-cf04bd966897",
-      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461",
-      "https://images.unsplash.com/photo-1562438668-bcf0ca6578f0"
+      "/IMG_1837.jpeg",
+      "/Thumbnail%20.jpg",
+      "/Thumbnail.png"
     ],
     galleryDescriptions: [
       "Luxury chaise lounge with panoramic views",
@@ -94,7 +92,7 @@ export const featuredProjects = [
   {
     id: 4,
     name: "Contemporary Elegance",
-    image: "https://images.unsplash.com/photo-1599696848652-f0ff23bc911f",
+    image: "/IMG_1839.jpeg",
     quote: "Timeless sophistication",
     description: "A masterful blend of classic elegance and modern functionality with bespoke furniture and custom details.",
     category: "Residential",
@@ -102,18 +100,20 @@ export const featuredProjects = [
     area: "5,000 sq ft",
     year: "2023",
     gallery: [
-      "https://images.unsplash.com/photo-1599696848652-f0ff23bc911f",
-      "https://images.unsplash.com/photo-1581784878214-8d5596b98a01"
+      "/IMG_1839.jpeg",
+      "/IMG_1668.jpeg",
+      "/IMG_1825.jpeg"
     ],
     galleryDescriptions: [
       "Sophisticated living space with premium materials",
-      "Modern living area with statement lighting"
+      "Modern living area with statement lighting",
+      "Layered textures and refined finishes"
     ]
   },
   {
     id: 5,
     name: "Luxe Bedroom Retreat",
-    image: "https://images.unsplash.com/photo-1616594039964-ae9021a400a0",
+    image: "/Pi6.jpg",
     quote: "Rest in refined comfort",
     description: "A master bedroom featuring custom upholstery, layered lighting, and curated accessories.",
     category: "Residential",
@@ -121,18 +121,20 @@ export const featuredProjects = [
     area: "1,800 sq ft",
     year: "2024",
     gallery: [
-      "https://images.unsplash.com/photo-1616594039964-ae9021a400a0",
-      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461"
+      "/Pi6.jpg",
+      "/IMG_1837.jpeg",
+      "/IMG_1839.jpeg"
     ],
     galleryDescriptions: [
       "Master bedroom with geometric rug and premium finishes",
-      "Modern bedroom suite with floor-to-ceiling windows"
+      "Modern bedroom suite with floor-to-ceiling windows",
+      "Relaxed layering with sculptural accents"
     ]
   },
   {
     id: 6,
     name: "Urban Oasis",
-    image: "https://images.unsplash.com/photo-1578683010236-d716f9a3f461",
+    image: "/Thumbnail%20.jpg",
     quote: "City living redefined",
     description: "A contemporary urban residence with floor-to-ceiling windows, smart home integration, and designer furnishings.",
     category: "Residential",
@@ -140,18 +142,20 @@ export const featuredProjects = [
     area: "3,600 sq ft",
     year: "2023",
     gallery: [
-      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461",
-      "https://images.unsplash.com/photo-1616594039964-ae9021a400a0"
+      "/Thumbnail%20.jpg",
+      "/Pi6.jpg",
+      "/IMG_1668.jpeg"
     ],
     galleryDescriptions: [
       "Bedroom with stunning city views",
-      "Sophisticated sleeping quarters with premium textiles"
+      "Sophisticated sleeping quarters with premium textiles",
+      "Refined detailing with understated luxury"
     ]
   },
   {
     id: 7,
     name: "Minimalist Haven",
-    image: "https://images.unsplash.com/photo-1562438668-bcf0ca6578f0",
+    image: "/Thumbnail.png",
     quote: "Less is more",
     description: "A minimalist masterpiece showcasing clean lines, neutral tones, and carefully selected statement pieces.",
     category: "Residential",
@@ -159,12 +163,14 @@ export const featuredProjects = [
     area: "2,400 sq ft",
     year: "2024",
     gallery: [
-      "https://images.unsplash.com/photo-1562438668-bcf0ca6578f0",
-      "https://images.unsplash.com/photo-1639145044835-ec083afa6ebb"
+      "/Thumbnail.png",
+      "/IMG_1825.jpeg",
+      "/IMG_1837.jpeg"
     ],
     galleryDescriptions: [
       "Minimalist bedroom with clean lines",
-      "Functional luxury workspace design"
+      "Functional luxury workspace design",
+      "Calm, sculptural interiors with tailored finishes"
     ]
   },
   {
@@ -207,76 +213,78 @@ export const featuredProjects = [
   }
 ];
 
-export const additionalProjects = [
-  {
-    id: 10,
-    name: "Executive Office Suite",
-    image: "https://images.unsplash.com/photo-1610834651684-35c299a31164",
-    quote: "Power meets elegance",
-    description: "A sophisticated office space featuring custom millwork, premium leather furnishings, and statement lighting.",
-    category: "Commercial",
-    location: "Hong Kong",
-    area: "2,000 sq ft",
-    year: "2023"
-  },
-  {
-    id: 11,
-    name: "Modern Workspace",
-    image: "https://images.unsplash.com/photo-1685002238434-62022421d250",
-    quote: "Productivity in style",
-    description: "A contemporary workspace with integrated storage solutions and ergonomic design principles.",
-    category: "Commercial",
-    location: "San Francisco, CA",
-    area: "1,800 sq ft",
-    year: "2024"
-  },
-  {
-    id: 12,
-    name: "Luxury Dining Room",
-    image: "https://images.unsplash.com/photo-1621293954908-907159247fc8",
-    quote: "Entertain in grandeur",
-    description: "An opulent dining room with custom chandelier, designer furniture, and rich wood finishes.",
-    category: "Residential",
-    location: "Monaco",
-    area: "1,000 sq ft",
-    year: "2023"
-  },
-  {
-    id: 13,
-    name: "Chic Lounge Space",
-    image: "https://images.unsplash.com/photo-1564078516393-cf04bd966897",
-    quote: "Relaxation perfected",
-    description: "A cozy yet sophisticated lounge area with plush furnishings and warm ambient lighting.",
-    category: "Residential",
-    location: "Barcelona, Spain",
-    area: "900 sq ft",
-    year: "2024"
-  },
-  {
-    id: 14,
-    name: "Grand Living Hall",
-    image: "https://images.unsplash.com/photo-1599696848652-f0ff23bc911f",
-    quote: "Impressively spacious",
-    description: "A magnificent living hall with high ceilings, custom moldings, and curated art collection.",
-    category: "Residential",
-    location: "Rome, Italy",
-    area: "3,800 sq ft",
-    year: "2023"
-  },
-  {
-    id: 15,
-    name: "Modern Loft Living",
-    image: "https://images.unsplash.com/photo-1581784878214-8d5596b98a01",
-    quote: "Industrial meets luxury",
-    description: "A converted loft space featuring exposed elements balanced with refined contemporary furnishings.",
-    category: "Residential",
-    location: "Berlin, Germany",
-    area: "2,600 sq ft",
-    year: "2024"
-  }
-];
+// TODO: The available public assets were not confidently matched to the final two featured projects, so those entries remain unchanged until better local images are added.
 
-export const allProjects = [...featuredProjects, ...additionalProjects];
+// export const additionalProjects = [
+//   {
+//     id: 10,
+//     name: "Executive Office Suite",
+//     image: "https://images.unsplash.com/photo-1610834651684-35c299a31164",
+//     quote: "Power meets elegance",
+//     description: "A sophisticated office space featuring custom millwork, premium leather furnishings, and statement lighting.",
+//     category: "Commercial",
+//     location: "Hong Kong",
+//     area: "2,000 sq ft",
+//     year: "2023"
+//   },
+//   {
+//     id: 11,
+//     name: "Modern Workspace",
+//     image: "https://images.unsplash.com/photo-1685002238434-62022421d250",
+//     quote: "Productivity in style",
+//     description: "A contemporary workspace with integrated storage solutions and ergonomic design principles.",
+//     category: "Commercial",
+//     location: "San Francisco, CA",
+//     area: "1,800 sq ft",
+//     year: "2024"
+//   },
+//   {
+//     id: 12,
+//     name: "Luxury Dining Room",
+//     image: "https://images.unsplash.com/photo-1621293954908-907159247fc8",
+//     quote: "Entertain in grandeur",
+//     description: "An opulent dining room with custom chandelier, designer furniture, and rich wood finishes.",
+//     category: "Residential",
+//     location: "Monaco",
+//     area: "1,000 sq ft",
+//     year: "2023"
+//   },
+//   {
+//     id: 13,
+//     name: "Chic Lounge Space",
+//     image: "https://images.unsplash.com/photo-1564078516393-cf04bd966897",
+//     quote: "Relaxation perfected",
+//     description: "A cozy yet sophisticated lounge area with plush furnishings and warm ambient lighting.",
+//     category: "Residential",
+//     location: "Barcelona, Spain",
+//     area: "900 sq ft",
+//     year: "2024"
+//   },
+//   {
+//     id: 14,
+//     name: "Grand Living Hall",
+//     image: "https://images.unsplash.com/photo-1599696848652-f0ff23bc911f",
+//     quote: "Impressively spacious",
+//     description: "A magnificent living hall with high ceilings, custom moldings, and curated art collection.",
+//     category: "Residential",
+//     location: "Rome, Italy",
+//     area: "3,800 sq ft",
+//     year: "2023"
+//   },
+//   {
+//     id: 15,
+//     name: "Modern Loft Living",
+//     image: "https://images.unsplash.com/photo-1581784878214-8d5596b98a01",
+//     quote: "Industrial meets luxury",
+//     description: "A converted loft space featuring exposed elements balanced with refined contemporary furnishings.",
+//     category: "Residential",
+//     location: "Berlin, Germany",
+//     area: "2,600 sq ft",
+//     year: "2024"
+//   }
+// ];
+
+export const allProjects = [...featuredProjects];
 
 export const testimonials = [
   {
@@ -332,7 +340,7 @@ export const companyInfo = {
   founder: {
     // name: "Sophia Sterling",
     title: "Founder & Creative Director",
-    image: "https://images.pexels.com/photos/33871730/pexels-photo-33871730.jpeg",
+    image: "",
     bio: "With over 15 years of experience in luxury interior design, Sophia Sterling has established Digant Interiors as a beacon of elegance and innovation in the design world."
   },
   about: {
@@ -343,9 +351,9 @@ export const companyInfo = {
     philosophy: "We believe that true luxury lies in the perfect harmony of aesthetics, functionality, and craftsmanship. Every project we undertake is a testament to our dedication to creating spaces that inspire and endure."
   },
   contact: {
-    email: "hello@digantinteriors.com",
+    email: "digantinteriors@gmail.com",
     phone: "9834433978",
-    address: "450 Park Avenue, Suite 2100, New York, NY 10022",
+    address: "Hiranandani Estate, Thane West, Maharashtra, India",
     hours: "Monday - Friday: 9:00 AM - 6:00 PM"
   },
   social: {
