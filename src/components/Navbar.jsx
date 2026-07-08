@@ -1,6 +1,6 @@
 import { useState, useEffect } from "react";
 import { Link, useLocation, useNavigate } from "react-router-dom";
-import { Menu, X } from "lucide-react";
+import { Menu, UserCircle2, X } from "lucide-react";
 import { companyInfo } from "../data/mockData";
 
 const Navbar = () => {
@@ -88,13 +88,11 @@ const Navbar = () => {
             ))}
           </div>
 
-          {/* Founder Profile Image */}
+          {/* Founder Profile Icon */}
           <div className="hidden md:block">
-            <img
-              src={companyInfo.founder.image}
-              alt={companyInfo.founder.name}
-              className="w-12 h-12 rounded-full object-cover border-2 border-[#D4AF37] shadow-md"
-            />
+            <div className="flex h-12 w-12 items-center justify-center rounded-full border-2 border-[#D4AF37] bg-white shadow-md text-[#D4AF37]">
+              <UserCircle2 className="h-8 w-8" />
+            </div>
           </div>
 
           {/* Mobile Menu Button */}
@@ -133,11 +131,9 @@ const Navbar = () => {
             </Link>
           ))}
           <div className="pt-4 flex items-center space-x-3">
-            <img
-              src={companyInfo.founder.image}
-              alt={companyInfo.founder.name}
-              className="w-10 h-10 rounded-full object-cover border-2 border-[#D4AF37]"
-            />
+            <div className="flex h-10 w-10 items-center justify-center rounded-full border-2 border-[#D4AF37] bg-white text-[#D4AF37]">
+              <UserCircle2 className="h-7 w-7" />
+            </div>
             <div>
               <p className="text-sm font-semibold text-[#2c2c2c]">{companyInfo.founder.name}</p>
               <p className="text-xs text-gray-600">{companyInfo.founder.title}</p>

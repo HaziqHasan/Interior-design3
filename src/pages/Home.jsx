@@ -14,8 +14,8 @@ const Home = () => {
   return (
     <div className="min-h-screen">
       <HeroSlider />
-      <FeaturedProjects />
       <BeforeAfterSlider />
+      <FeaturedProjects />
       <AboutSection />
       <TestimonialsSection />
       <ContactSection />
